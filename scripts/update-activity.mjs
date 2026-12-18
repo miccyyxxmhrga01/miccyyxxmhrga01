@@ -1,28 +1,77 @@
-// Run with Node 20+ to refresh the public, signed-out GitHub calendar snapshot.
+// In Actions, use GitHub's API. Local refreshes need only Node 20+.
 import { writeFile } from 'node:fs/promises';
 
 const profile = 'miccyyxxmhrga01';
-const response = await fetch(`https://github.com/users/${profile}/contributions`, {
-  headers: { 'Accept-Language': 'en' },
-  signal: AbortSignal.timeout(15000),
-});
-if (!response.ok) throw new Error(`GitHub calendar returned HTTP ${response.status}`);
+const today = new Date().toISOString().slice(0, 10);
+const dayMs = 86_400_000;
+const firstDay = Date.parse(today) - 14 * dayMs;
 
-const html = await response.text();
-const days = [];
-// Match only the tooltip attached to this exact calendar square. GitHub
-// groups the grid by weekday, so the last few cells aren't consecutive.
-const cells = /data-date="(\d{4}-\d{2}-\d{2})"[^>]* id="(contribution-day-[\w-]+)"[^>]*><\/td>\s*<tool-tip[^>]* for="\2"[^>]*>(No|[\d,]+) contributions? on /g;
-for (const [, date, , label] of html.matchAll(cells)) {
-  const count = label === 'No' ? 0 : Number(label.replaceAll(',', ''));
-  days.push({ date, count });
+async function apiCalendar(token) {
+  const query = `query($login: String!, $from: DateTime!, $to: DateTime!) {
+    user(login: $login) {
+      contributionsCollection(from: $from, to: $to) {
+        contributionCalendar {
+          weeks { contributionDays { date count: contributionCount } }
+        }
+      }
+    }
+  }`;
+  const variables = {
+    login: profile,
+    from: new Date(firstDay).toISOString(),
+    to: new Date(Date.parse(today) - 1000).toISOString(),
+  };
+  const response = await fetch('https://api.github.com/graphql', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, variables }),
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!response.ok) throw new Error(`GitHub API returned HTTP ${response.status}`);
+  const { data, errors } = await response.json();
+  if (errors?.length) throw new Error('GitHub API could not return the calendar.');
+  return data.user.contributionsCollection.contributionCalendar.weeks.flatMap(w => w.contributionDays);
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const series = days.filter(d => d.date < today).sort((a, b) => a.date.localeCompare(b.date)).slice(-14);
-if (series.length !== 14 || series.some(({ date, count }, i) =>
-  !Number.isSafeInteger(count) || Date.parse(today) - Date.parse(date) !== (14 - i) * 86400000
-)) throw new Error('Missing or incomplete contributions. Kept the previous chart.');
+async function publicCalendar() {
+  const response = await fetch(`https://github.com/users/${profile}/contributions`, {
+    headers: { 'Accept-Language': 'en' },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!response.ok) throw new Error(`GitHub calendar returned HTTP ${response.status}`);
+  const html = await response.text();
+  // Match the tooltip attached to each calendar square by its ID.
+  const cells = /data-date="(\d{4}-\d{2}-\d{2})"[^>]* id="(contribution-day-[\w-]+)"[^>]*><\/td>\s*<tool-tip[^>]* for="\2"[^>]*>(No|[\d,]+) contributions? on /g;
+  return Array.from(html.matchAll(cells), ([, date, , label]) => ({
+    date, count: label === 'No' ? 0 : Number(label.replaceAll(',', '')),
+  }));
+}
+
+function completeSeries(days) {
+  const counts = new Map(days.map(d => [d.date, d.count]));
+  return Array.from({ length: 14 }, (_, i) => {
+    const date = new Date(firstDay + i * dayMs).toISOString().slice(0, 10);
+    const count = counts.get(date);
+    if (!Number.isSafeInteger(count) || count < 0) {
+      throw new Error(`Missing or invalid contribution count for ${date}.`);
+    }
+    return { date, count };
+  });
+}
+
+async function loadSeries() {
+  if (process.env.GITHUB_ACTIONS && process.env.GITHUB_TOKEN) {
+    try {
+      return completeSeries(await apiCalendar(process.env.GITHUB_TOKEN));
+    } catch {
+      console.warn('The GitHub API calendar is unavailable. Trying the public profile.');
+    }
+  }
+  return completeSeries(await publicCalendar());
+}
+
+// A failed refresh must leave the published graph intact.
+const series = await loadSeries();
 
 const shortDate = date => new Date(date).toLocaleDateString('en-US', {
   month: 'short', day: 'numeric', timeZone: 'UTC',

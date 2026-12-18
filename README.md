@@ -29,33 +29,55 @@ Some days I’m working on offline voice recognition. Other days I’m figuring 
 
 <a href="https://github.com/miccyyxxmhrga01/flashcad-app"><img src="assets/badges/flippyy.svg" alt="Flippyy" align="middle"></a> &nbsp; Turn notes, slides, and photos into flashcards.
 
-<a href="https://github.com/miccyyxxmhrga01/selene-cinematic-web"><img src="assets/badges/selene.svg" alt="Selene" align="middle"></a> &nbsp; Explore the Moon in 3D and visit six Apollo landing sites.
+<a href="https://github.com/miccyyxxmhrga01/selene-cinematic-web"><img src="assets/badges/selene.svg" alt="Selene" align="middle"></a> &nbsp; Explore the Moon in 3D and visit six Apollo landing sites.<br clear="both">
 
-<details>
-<summary><b>Tech stack</b></summary>
+<h2 align="center">Tech Stack</h2>
 
-- **Languages** · TypeScript, JavaScript, Python, Kotlin, Java, C
-- **Web** · React, Next.js, Vue, HTML, CSS, Tailwind CSS, Vite
-- **Backend and data** · Node.js, Spring Boot, MySQL, PostgreSQL, Firebase, Supabase
-- **Machine learning** · PyTorch, TensorFlow
-- **Tools and hosting** · Git, VS Code, Figma, Photoshop, Google Cloud, Render
-
-</details>
+<!-- Brand marks from Simple Icons (https://simpleicons.org), served locally. -->
+<p align="center">
+  <img src="assets/stack/c.svg" alt="C">
+  <img src="assets/stack/java.svg" alt="Java">
+  <img src="assets/stack/kotlin.svg" alt="Kotlin">
+  <img src="assets/stack/python.svg" alt="Python">
+  <img src="assets/stack/javascript.svg" alt="JavaScript">
+  <img src="assets/stack/typescript.svg" alt="TypeScript">
+  <img src="assets/stack/html5.svg" alt="HTML5">
+  <img src="assets/stack/css3.svg" alt="CSS3">
+  <img src="assets/stack/tailwindcss.svg" alt="Tailwind CSS">
+  <img src="assets/stack/react.svg" alt="React">
+  <img src="assets/stack/nextjs.svg" alt="Next.js">
+  <img src="assets/stack/vue.svg" alt="Vue.js">
+  <img src="assets/stack/vite.svg" alt="Vite">
+  <img src="assets/stack/nodejs.svg" alt="Node.js">
+  <img src="assets/stack/springboot.svg" alt="Spring Boot">
+  <img src="assets/stack/mysql.svg" alt="MySQL">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
+  <img src="assets/stack/supabase.svg" alt="Supabase">
+  <img src="assets/stack/firebase.svg" alt="Firebase">
+  <img src="assets/stack/googlecloud.svg" alt="Google Cloud">
+  <img src="assets/stack/render.svg" alt="Render">
+  <img src="assets/stack/pytorch.svg" alt="PyTorch">
+  <img src="assets/stack/tensorflow.svg" alt="TensorFlow">
+  <img src="assets/stack/git.svg" alt="Git">
+  <img src="assets/stack/vscode.svg" alt="VS Code">
+  <img src="assets/stack/figma.svg" alt="Figma">
+  <img src="assets/stack/photoshop.svg" alt="Photoshop">
+</p>
 
 <h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://github.com/miccyyxxmhrga01"><img src="assets/badges/github.svg" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/mic-dahryl-caybin-6a995a403/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:caybinmicdahryl01@gmail.com"><img src="assets/badges/gmail.svg" alt="Email Mic"></a>
-  <a href="https://micdahryl.web.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="mailto:caybinmicdahryl@gmail.com"><img src="assets/badges/gmail.svg" alt="Email Mic"></a>
+  <a href="https://portfolio-bay-rho-63.vercel.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio"></a>
 </p>
 
 > I’m open to student projects and open-source collaborations. If you’re building a web or mobile app, I’d love to hear what you’re working on.
 
 <h2 align="center">Contributions</h2>
 
-<!-- Refresh the dated chart with: node scripts/update-activity.mjs -->
+<!-- GitHub Actions updates this chart daily at 08:30 Asia/Manila. Local refresh: node scripts/update-activity.mjs -->
 <a href="https://github.com/miccyyxxmhrga01?tab=overview">
-  <img src="assets/activity.svg" width="100%" alt="Two weeks of daily GitHub contributions. Open my profile for the current calendar.">
+  <img src="assets/activity.svg" width="100%" alt="GitHub contributions for the last 14 complete days, updated daily.">
 </a>
