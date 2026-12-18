@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="72" viewBox="0 0 82 72" role="img" aria-label="Tailwind CSS">
+  <title>Tailwind CSS</title>
+  <rect width="82" height="72" rx="5" fill="#050505"/>
+  <style>
+    @keyframes drift {
+      7% { transform: translate(-5px,-2px) rotate(-5deg) }
+      17% { transform: translate(5px,-3px) rotate(5deg) }
+      25% { transform: none }
+    }
+    @keyframes glint {
+      0%, 5%, 20%, 100% { opacity: 0; transform: scale(.55) rotate(-15deg) }
+      11% { opacity: 1; transform: scale(1) rotate(12deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark, .shine { animation: drift 6s cubic-bezier(.77,0,.175,1) 1400ms infinite; transform-origin: 41px 27px }
+      .shine { animation-name: glint; transform-origin: 65px 14px }
+    }
+  </style>
+  <g class="mark">
+    <path fill="#fff" transform="translate(25 11) scale(1.33333)" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/>
+  </g>
+  <path class="shine" opacity="0" fill="#fff" d="M65 7Q65 14 71 14Q65 14 65 21Q65 14 59 14Q65 14 65 7Z"/>
+  <text x="41" y="61" fill="#eee" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">Tailwind CSS</text>
+</svg>

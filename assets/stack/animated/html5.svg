@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="72" viewBox="0 0 82 72" role="img" aria-label="HTML5">
+  <title>HTML5</title>
+  <rect width="82" height="72" rx="5" fill="#050505"/>
+  <style>
+    @keyframes rock {
+      6% { transform: translateY(-3px) rotate(13deg) scale(1.08) }
+      14% { transform: translateY(-2px) rotate(-7deg) scale(1.04) }
+      22% { transform: none }
+    }
+    @keyframes glint {
+      0%, 5%, 20%, 100% { opacity: 0; transform: scale(.55) rotate(-15deg) }
+      11% { opacity: 1; transform: scale(1) rotate(12deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark, .shine { animation: rock 6s cubic-bezier(.77,0,.175,1) 1050ms infinite; transform-origin: 41px 27px }
+      .shine { animation-name: glint; transform-origin: 65px 14px }
+    }
+  </style>
+  <g class="mark">
+    <path fill="#fff" transform="translate(25 11) scale(1.33333)" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
+  </g>
+  <path class="shine" opacity="0" fill="#fff" d="M65 7Q65 14 71 14Q65 14 65 21Q65 14 59 14Q65 14 65 7Z"/>
+  <text x="41" y="61" fill="#eee" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">HTML5</text>
+</svg>

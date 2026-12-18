@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="72" viewBox="0 0 82 72" role="img" aria-label="Supabase">
+  <title>Supabase</title>
+  <rect width="82" height="72" rx="5" fill="#050505"/>
+  <style>
+    @keyframes strike {
+      6% { transform: translate(2px,-4px) rotate(6deg) scale(1.05) }
+      10% { transform: translate(-2px,2px) rotate(-4deg) scale(1.12) }
+      15% { transform: translateY(-1px) scale(1.03) }
+      20% { transform: none }
+    }
+    @keyframes glint {
+      0%, 5%, 20%, 100% { opacity: 0; transform: scale(.55) rotate(-15deg) }
+      11% { opacity: 1; transform: scale(1) rotate(12deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark, .shine { animation: strike 6s cubic-bezier(.77,0,.175,1) 2975ms infinite; transform-origin: 41px 27px }
+      .shine { animation-name: glint; transform-origin: 65px 14px }
+    }
+  </style>
+  <g class="mark">
+    <path fill="#fff" transform="translate(25 11) scale(1.33333)" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/>
+  </g>
+  <path class="shine" opacity="0" fill="#fff" d="M65 7Q65 14 71 14Q65 14 65 21Q65 14 59 14Q65 14 65 7Z"/>
+  <text x="41" y="61" fill="#eee" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">Supabase</text>
+</svg>

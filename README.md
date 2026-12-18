@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mic-still.png">
-    <img src="assets/mic.gif" width="100%" alt="Mic! A manga portrait of a developer in a pinstriped jacket, with ink petals drifting past.">
+    <img src="assets/mic.gif" width="100%" alt="miccyyxxx in white on a black brushstroke, beside a manga portrait with drifting petals.">
   </picture>
   <br>
   <a href="https://github.com/miccyyxxmhrga01?tab=repositories&amp;sort=stargazers"><img width="134" alt="Stars across my GitHub repositories" src="https://img.shields.io/github/stars/miccyyxxmhrga01?affiliations=OWNER&amp;label=%E2%98%85%20Stars&amp;style=for-the-badge&amp;labelColor=000000&amp;color=000000"></a>
@@ -41,33 +41,33 @@ Some days I’m working on offline voice recognition. Other days I’m figuring 
 
 <!-- Brand marks from Simple Icons (https://simpleicons.org), served locally. -->
 <p align="center">
-  <img src="assets/stack/c.svg" alt="C">
-  <img src="assets/stack/java.svg" alt="Java">
-  <img src="assets/stack/kotlin.svg" alt="Kotlin">
-  <img src="assets/stack/python.svg" alt="Python">
-  <img src="assets/stack/javascript.svg" alt="JavaScript">
-  <img src="assets/stack/typescript.svg" alt="TypeScript">
-  <img src="assets/stack/html5.svg" alt="HTML5">
-  <img src="assets/stack/css3.svg" alt="CSS3">
-  <img src="assets/stack/tailwindcss.svg" alt="Tailwind CSS">
-  <img src="assets/stack/react.svg" alt="React">
-  <img src="assets/stack/nextjs.svg" alt="Next.js">
-  <img src="assets/stack/vue.svg" alt="Vue.js">
-  <img src="assets/stack/vite.svg" alt="Vite">
-  <img src="assets/stack/nodejs.svg" alt="Node.js">
-  <img src="assets/stack/springboot.svg" alt="Spring Boot">
-  <img src="assets/stack/mysql.svg" alt="MySQL">
-  <img src="assets/stack/postgresql.svg" alt="PostgreSQL">
-  <img src="assets/stack/supabase.svg" alt="Supabase">
-  <img src="assets/stack/firebase.svg" alt="Firebase">
-  <img src="assets/stack/googlecloud.svg" alt="Google Cloud">
-  <img src="assets/stack/render.svg" alt="Render">
-  <img src="assets/stack/pytorch.svg" alt="PyTorch">
-  <img src="assets/stack/tensorflow.svg" alt="TensorFlow">
-  <img src="assets/stack/git.svg" alt="Git">
-  <img src="assets/stack/vscode.svg" alt="VS Code">
-  <img src="assets/stack/figma.svg" alt="Figma">
-  <img src="assets/stack/photoshop.svg" alt="Photoshop">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/c.svg"><img src="assets/stack/animated/c.svg" alt="C"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/java.svg"><img src="assets/stack/animated/java.svg" alt="Java"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/kotlin.svg"><img src="assets/stack/animated/kotlin.svg" alt="Kotlin"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/python.svg"><img src="assets/stack/animated/python.svg" alt="Python"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/javascript.svg"><img src="assets/stack/animated/javascript.svg" alt="JavaScript"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/typescript.svg"><img src="assets/stack/animated/typescript.svg" alt="TypeScript"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/html5.svg"><img src="assets/stack/animated/html5.svg" alt="HTML5"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/css3.svg"><img src="assets/stack/animated/css3.svg" alt="CSS3"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/tailwindcss.svg"><img src="assets/stack/animated/tailwindcss.svg" alt="Tailwind CSS"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/react.svg"><img src="assets/stack/animated/react.svg" alt="React"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/nextjs.svg"><img src="assets/stack/animated/nextjs.svg" alt="Next.js"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/vue.svg"><img src="assets/stack/animated/vue.svg" alt="Vue.js"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/vite.svg"><img src="assets/stack/animated/vite.svg" alt="Vite"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/nodejs.svg"><img src="assets/stack/animated/nodejs.svg" alt="Node.js"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/springboot.svg"><img src="assets/stack/animated/springboot.svg" alt="Spring Boot"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/mysql.svg"><img src="assets/stack/animated/mysql.svg" alt="MySQL"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/postgresql.svg"><img src="assets/stack/animated/postgresql.svg" alt="PostgreSQL"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/supabase.svg"><img src="assets/stack/animated/supabase.svg" alt="Supabase"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/firebase.svg"><img src="assets/stack/animated/firebase.svg" alt="Firebase"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/googlecloud.svg"><img src="assets/stack/animated/googlecloud.svg" alt="Google Cloud"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/render.svg"><img src="assets/stack/animated/render.svg" alt="Render"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/pytorch.svg"><img src="assets/stack/animated/pytorch.svg" alt="PyTorch"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/tensorflow.svg"><img src="assets/stack/animated/tensorflow.svg" alt="TensorFlow"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/git.svg"><img src="assets/stack/animated/git.svg" alt="Git"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/vscode.svg"><img src="assets/stack/animated/vscode.svg" alt="VS Code"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/figma.svg"><img src="assets/stack/animated/figma.svg" alt="Figma"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack/photoshop.svg"><img src="assets/stack/animated/photoshop.svg" alt="Photoshop"></picture>
 </p>
 
 <h2 align="center">Connect</h2>

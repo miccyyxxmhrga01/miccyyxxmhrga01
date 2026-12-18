@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="72" viewBox="0 0 82 72" role="img" aria-label="VS Code">
+  <title>VS Code</title>
+  <rect width="82" height="72" rx="5" fill="#050505"/>
+  <style>
+    @keyframes fold {
+      6% { transform: translateX(3px) rotate(9deg) scale(.94,1.03) }
+      14% { transform: translateX(-2px) rotate(-4deg) scale(1.09,1.05) }
+      21% { transform: none }
+    }
+    @keyframes glint {
+      0%, 5%, 20%, 100% { opacity: 0; transform: scale(.55) rotate(-15deg) }
+      11% { opacity: 1; transform: scale(1) rotate(12deg) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark, .shine { animation: fold 6s cubic-bezier(.77,0,.175,1) 4200ms infinite; transform-origin: 41px 27px }
+      .shine { animation-name: glint; transform-origin: 65px 14px }
+    }
+  </style>
+  <g class="mark">
+    <path fill="#fff" transform="translate(25 11) scale(1.33333)" d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448v10.896z"/>
+  </g>
+  <path class="shine" opacity="0" fill="#fff" d="M65 7Q65 14 71 14Q65 14 65 21Q65 14 59 14Q65 14 65 7Z"/>
+  <text x="41" y="61" fill="#eee" font-family="Arial,Helvetica,sans-serif" font-size="11" text-anchor="middle">VS Code</text>
+</svg>
