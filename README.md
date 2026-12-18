@@ -11,7 +11,10 @@
 
 <h2 align="center">Know About Me</h2>
 
-<img align="left" width="30%" src="assets/brain.png" alt="">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/brain.png">
+  <img align="left" width="30%" src="assets/brain.gif" alt="">
+</picture>
 
 ### Hey, I’m Mic Dahryl Caybin
 
@@ -21,7 +24,10 @@ Some days I’m working on offline voice recognition. Other days I’m figuring 
 
 ---
 
-<img align="right" width="19%" src="assets/flame.png" alt="">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/flame.png">
+  <img align="right" width="19%" src="assets/flame.gif" alt="">
+</picture>
 
 ### Top Projects
 
