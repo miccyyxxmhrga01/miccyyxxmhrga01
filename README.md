@@ -18,9 +18,9 @@
 
 ### Hey, I’m Mic Dahryl Caybin
 
-I’m a computer science student in the Philippines. I build web and mobile apps, mostly with TypeScript, React, and Python.
+Full-stack web and mobile developer from the Philippines, currently studying Computer Science.
 
-Some days I’m working on offline voice recognition. Other days I’m figuring out how to fit the Moon into a single HTML file.<br clear="both">
+I help turn ideas into polished, working products—whether that’s a responsive web app, a cross-platform mobile tool, or a custom AI-powered backend. Open for freelance commissions and collaborations.<br clear="both">
 
 ---
 
