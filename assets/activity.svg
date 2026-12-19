@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="274" viewBox="0 0 880 274" role="img" aria-labelledby="title details">
-  <title id="title">53 contributions  ·  Dec 4 – Dec 17, 2026</title>
-  <desc id="details">Dec 4 0, Dec 5 6, Dec 6 15, Dec 7 3, Dec 8 0, Dec 9 0, Dec 10 2, Dec 11 6, Dec 12 0, Dec 13 8, Dec 14 0, Dec 15 0, Dec 16 6, Dec 17 7</desc>
+  <title id="title">65 contributions  ·  Dec 5 – Dec 18, 2026</title>
+  <desc id="details">Dec 5 6, Dec 6 15, Dec 7 3, Dec 8 0, Dec 9 0, Dec 10 2, Dec 11 6, Dec 12 0, Dec 13 8, Dec 14 0, Dec 15 0, Dec 16 6, Dec 17 7, Dec 18 12</desc>
   <style>
     @media (max-width: 540px) {
       text { font-size: 26px }
@@ -15,26 +15,26 @@
   </defs>
   <rect width="880" height="274" fill="#0d1117"/>
   <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b8c0c9">
-    <text class="heading" x="440" y="35" font-size="19" fill="#f0f3f6" font-weight="bold">53 contributions  ·  Dec 4 – Dec 17, 2026</text>
+    <text class="heading" x="440" y="35" font-size="19" fill="#f0f3f6" font-weight="bold">65 contributions  ·  Dec 5 – Dec 18, 2026</text>
     <path d="M49 225H829" stroke="#30363d"/><text x="27" y="230">0</text>
     <path d="M49 173H829" stroke="#30363d"/><text x="27" y="178">5</text>
     <path d="M49 121H829" stroke="#30363d"/><text x="27" y="126">10</text>
     <path d="M49 69H829" stroke="#30363d"/><text x="27" y="74">15</text>
-    <path d="M49 225 C74 225 84 163 109 163 C134 163 144 69 169 69 C194 69 204 194 229 194 C254 194 264 225 289 225 C314 225 324 225 349 225 C374 225 384 204 409 204 C434 204 444 163 469 163 C494 163 504 225 529 225 C554 225 564 142 589 142 C614 142 624 225 649 225 C674 225 684 225 709 225 C734 225 744 163 769 163 C794 163 804 152 829 152 V225 H49 Z" fill="url(#shade)"/>
-    <path d="M49 225 C74 225 84 163 109 163 C134 163 144 69 169 69 C194 69 204 194 229 194 C254 194 264 225 289 225 C314 225 324 225 349 225 C374 225 384 204 409 204 C434 204 444 163 469 163 C494 163 504 225 529 225 C554 225 564 142 589 142 C614 142 624 225 649 225 C674 225 684 225 709 225 C734 225 744 163 769 163 C794 163 804 152 829 152" fill="none" stroke="#f0f3f6" stroke-width="2.5"/>
-    <circle cx="49" cy="225" r="3.8" fill="#fff"/><text x="49" y="257">Dec 4</text>
-    <circle cx="109" cy="163" r="3.8" fill="#fff"/>
-    <circle cx="169" cy="69" r="3.8" fill="#fff"/><text x="169" y="257">Dec 6</text>
-    <circle cx="229" cy="194" r="3.8" fill="#fff"/>
-    <circle cx="289" cy="225" r="3.8" fill="#fff"/><text x="289" y="257">Dec 8</text>
-    <circle cx="349" cy="225" r="3.8" fill="#fff"/>
-    <circle cx="409" cy="204" r="3.8" fill="#fff"/><text x="409" y="257">Dec 10</text>
-    <circle cx="469" cy="163" r="3.8" fill="#fff"/>
-    <circle cx="529" cy="225" r="3.8" fill="#fff"/><text x="529" y="257">Dec 12</text>
-    <circle cx="589" cy="142" r="3.8" fill="#fff"/>
-    <circle cx="649" cy="225" r="3.8" fill="#fff"/><text x="649" y="257">Dec 14</text>
-    <circle cx="709" cy="225" r="3.8" fill="#fff"/>
-    <circle cx="769" cy="163" r="3.8" fill="#fff"/>
-    <circle cx="829" cy="152" r="3.8" fill="#fff"/><text x="829" y="257">Dec 17</text>
+    <path d="M49 163 C74 163 84 69 109 69 C134 69 144 194 169 194 C194 194 204 225 229 225 C254 225 264 225 289 225 C314 225 324 204 349 204 C374 204 384 163 409 163 C434 163 444 225 469 225 C494 225 504 142 529 142 C554 142 564 225 589 225 C614 225 624 225 649 225 C674 225 684 163 709 163 C734 163 744 152 769 152 C794 152 804 100 829 100 V225 H49 Z" fill="url(#shade)"/>
+    <path d="M49 163 C74 163 84 69 109 69 C134 69 144 194 169 194 C194 194 204 225 229 225 C254 225 264 225 289 225 C314 225 324 204 349 204 C374 204 384 163 409 163 C434 163 444 225 469 225 C494 225 504 142 529 142 C554 142 564 225 589 225 C614 225 624 225 649 225 C674 225 684 163 709 163 C734 163 744 152 769 152 C794 152 804 100 829 100" fill="none" stroke="#f0f3f6" stroke-width="2.5"/>
+    <circle cx="49" cy="163" r="3.8" fill="#fff"/><text x="49" y="257">Dec 5</text>
+    <circle cx="109" cy="69" r="3.8" fill="#fff"/>
+    <circle cx="169" cy="194" r="3.8" fill="#fff"/><text x="169" y="257">Dec 7</text>
+    <circle cx="229" cy="225" r="3.8" fill="#fff"/>
+    <circle cx="289" cy="225" r="3.8" fill="#fff"/><text x="289" y="257">Dec 9</text>
+    <circle cx="349" cy="204" r="3.8" fill="#fff"/>
+    <circle cx="409" cy="163" r="3.8" fill="#fff"/><text x="409" y="257">Dec 11</text>
+    <circle cx="469" cy="225" r="3.8" fill="#fff"/>
+    <circle cx="529" cy="142" r="3.8" fill="#fff"/><text x="529" y="257">Dec 13</text>
+    <circle cx="589" cy="225" r="3.8" fill="#fff"/>
+    <circle cx="649" cy="225" r="3.8" fill="#fff"/><text x="649" y="257">Dec 15</text>
+    <circle cx="709" cy="163" r="3.8" fill="#fff"/>
+    <circle cx="769" cy="152" r="3.8" fill="#fff"/>
+    <circle cx="829" cy="100" r="3.8" fill="#fff"/><text x="829" y="257">Dec 18</text>
   </g>
 </svg>
