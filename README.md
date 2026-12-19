@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mic-still.png">
-    <img src="assets/mic.gif" width="100%" alt="miccyyxxx in white on a black brushstroke, beside a manga portrait with drifting petals.">
+    <img src="assets/mic.gif" width="100%" alt="Animated miccyyxxx wordmark in black on white, beside a manga portrait with drifting petals.">
   </picture>
   <br>
   <a href="https://github.com/miccyyxxmhrga01?tab=repositories&amp;sort=stargazers"><img width="134" alt="Stars across my GitHub repositories" src="https://img.shields.io/github/stars/miccyyxxmhrga01?affiliations=OWNER&amp;label=%E2%98%85%20Stars&amp;style=for-the-badge&amp;labelColor=000000&amp;color=000000"></a>
