@@ -31,11 +31,11 @@ I help turn ideas into polished, working products—whether that’s a responsiv
 
 ### Top Projects
 
-<a href="https://github.com/miccyyxxmhrga01/nexa-ai"><img src="assets/badges/axis.svg" alt="Axis" align="middle"></a> &nbsp; Ask a question out loud and get an answer, even offline.
+<a href="https://github.com/miccyyxxmhrga01/aion-memory"><img src="assets/badges/aion.svg" alt="Aion" align="middle"></a> &nbsp; Share local Markdown memory across AI assistants in a 3D hub.
 
-<a href="https://github.com/miccyyxxmhrga01/flashcad-app"><img src="assets/badges/flippyy.svg" alt="Flippyy" align="middle"></a> &nbsp; Turn notes, slides, and photos into flashcards.
+<a href="https://github.com/miccyyxxmhrga01/univia-app"><img src="assets/badges/univia.svg" alt="Univia" align="middle"></a> &nbsp; Manage campus organizations, chats, and PDF approvals across Android and web.
 
-<a href="https://github.com/miccyyxxmhrga01/selene-cinematic-web"><img src="assets/badges/selene.svg" alt="Selene" align="middle"></a> &nbsp; Explore the Moon in 3D and visit six Apollo landing sites.<br clear="both">
+<a href="https://github.com/miccyyxxmhrga01/nexa-ai"><img src="assets/badges/axis.svg" alt="Axis" align="middle"></a> &nbsp; Ask a question out loud and get an answer, even offline.<br clear="both">
 
 <h2 align="center">Tech Stack</h2>
 
